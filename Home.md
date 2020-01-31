@@ -1,4 +1,4 @@
-# Welcome to the WKND wiki!
+## Welcome to the WKND wiki!
 
 The `aem-guides-wknd` repository is used to store code for the [tutorial](https://docs.adobe.com/content/help/en/experience-manager-learn/getting-started-wknd-tutorial-develop/overview.html) and the [reference site](https://wknd.site/content/wknd/us/en.html). 
 
